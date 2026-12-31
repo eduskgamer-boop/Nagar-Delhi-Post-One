@@ -1,0 +1,46 @@
+NAGAR DELHI • Heritage and Fleet
+Original procedural artwork for this game, authored in Blender using art/studio.py, art/history.py, art/metro.py and art/fleet.py.
+These are interpretive exteriors and representative exhibits. No survey or scan is implied.
+The three-dimensional models do not contain Google imagery or Google 3D tiles.
+For the source and licence of the in-game map, see MAP-LICENSE.txt.
+
+CC0 1.0 source textures from Poly Haven, reduced to game resolution
+https://polyhaven.com/a/red_sandstone_wall
+https://polyhaven.com/a/sandstone_blocks_04
+https://polyhaven.com/a/grey_plaster_02
+https://polyhaven.com/a/old_sandstone_02
+https://polyhaven.com/a/red_sandstone_pavement
+https://polyhaven.com/a/asphalt_02
+https://polyhaven.com/a/concrete_pavement_02
+https://polyhaven.com/a/leafy_grass
+Sky and vehicle reflections use the tonemapped panorama
+https://polyhaven.com/a/kloppenheim_06
+https://polyhaven.com/license
+
+Hindi NPC dialogue • local synthesized audio
+Generated with Piper TTS 1.9.2, using the hi_IN medium voices Pratham, Priyamvada and Rohan.
+Model sources and model cards
+https://huggingface.co/rhasspy/piper-voices/tree/main/hi/hi_IN
+Training and corpus credits as described in the voice cards include PravalX and AI4Bharat.
+The Pratham dataset is marked CC BY-NC-SA 4.0 https://creativecommons.org/licenses/by-nc-sa/4.0/
+Review voice and dataset terms before any commercial release. Neural model weights are not bundled.
+No ElevenLabs calls were made for the supplied build.
+
+Game sound design
+Generated with Sound for NAGAR Delhi. Rain, wind, ambient traffic, road tires, engine, car horn and inside-train audio are individually mixed game effects. Loop crossfades and level adjustments were applied before compression. No sampled songs or soundtrack. Existing Hindi dialogue clips are retained. Local Hindi text-to-speech is optional.
+
+Resident face mesh
+Adapted from MakeHuman Community base.obj, released under CC0 in September 2020. Original credit header retained in art/base.obj.
+https://github.com/makehumancommunity/makehuman/blob/master/makehuman/data/3dobjs/base.obj
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Home materials • Poly Haven, CC0
+https://polyhaven.com/a/wood_floor_deck
+https://polyhaven.com/a/wood_table_001
+https://polyhaven.com/license
+
+Afterlight Grove — original Blender Douglas-fir, generated bark and needle sprays. Other woodland surfaces from Poly Haven under CC0 (bark_brown_02, forest_ground_04, forest_floor). Original forest and campfire effects generated with Sound. Embedded Three.js under MIT.
+
+Delhi residential expansion — procedural study, apartment furnishings, society wings, delivery activity, market and vehicle details. Original procedural chital, rabbits, brass lamps and gate. Siri Fort woodland is fictional and does not claim to map a real wildlife habitat.
+
+Driver update — Blender vehicle and commuter refinements, rigged hand poses and rear camera by the NAGAR team. The original CC0 MakeHuman base and Poly Haven imagery credited above are reused in the new geometry and materials.

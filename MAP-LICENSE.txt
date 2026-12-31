@@ -1,0 +1,9 @@
+Map data © OpenStreetMap contributors, https://www.openstreetmap.org/copyright
+NewDelhi extract via https://download.bbbike.org/osm/bbbike/NewDelhi/NewDelhi.osm.pbf
+The adapted map database (src/delhi.bin.gz) is also licensed under the Open Database License 1.0.
+https://opendatacommons.org/licenses/odbl/1-0/
+The database is embedded in index.html under script id delhi (base64, gzip). It can be extracted with:
+python -c "import re,base64;open('delhi.bin.gz','wb').write(base64.b64decode(re.search(r'id=.delhi. type=.text/plain.>([^<]+)',open('index.html').read()).group(1)))"
+Little endian signed int32 tables. A single integer count precedes each table (number of integers).
+Road vertices [x,y], links [from,to,rank], building proxies [x,y,width,depth,yaw*1000,levels], trees [x,y], green/water polygons [water,count,x,y,...], subway segments, waterways, runway segments [x1,y1,x2,y2]. x=(longitude-77.1909656)*979000, y=(28.5334344-latitude)*1108300.
+The place labels, game geometry, traffic, characters and incidents are illustrative. This is not a navigation service.
